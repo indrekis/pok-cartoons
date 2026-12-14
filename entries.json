@@ -1,0 +1,338 @@
+[
+  {
+    "id": "POK-001",
+    "title": "Гіпервізор та гостьові ОС",
+    "description": "Тут зображена робота гіпервізора першого типу. хата це в нас залізо, а кімнати - це ізольовані гостьові операційні системи, які ізольовані одні від одних. кожна ос думає, що вся хата їхня, тому зайчик (одна з гостьових ос) іде вирубити всюди світло бо йому так захтілося. коли він хотів виконати таку привілейовану операцію, cpu сповістив про це гіпервізор, який в свою чергу зробив операційній системі ілюзію того, що він вирубив світло в усій хаті, при тому що це він просто вимкнув світло в його кімнаті. проте ОС нічого не помічає і щиро вірить, що то він такий молодець все зробив",
+    "image": "images/POK-001.png",
+    "thumbnail": "thumbs/POK-001.jpg"
+  },
+  {
+    "id": "POK-002",
+    "title": "SegFault",
+    "description": "",
+    "image": "images/POK-002.jpg",
+    "thumbnail": "thumbs/POK-002.jpg"
+  },
+  {
+    "id": "POK-003",
+    "title": "Адресний простір #blessed",
+    "description": "",
+    "image": "images/POK-003.jpg",
+    "thumbnail": "thumbs/POK-003.jpg"
+  },
+  {
+    "id": "POK-004",
+    "title": "Родина процесорів",
+    "description": "",
+    "image": "images/POK-004.jpg",
+    "thumbnail": "thumbs/POK-004.jpg"
+  },
+  {
+    "id": "POK-005",
+    "title": "Intel vs AT&T",
+    "description": "",
+    "image": "images/POK-005.jpg",
+    "thumbnail": "thumbs/POK-005.jpg"
+  },
+  {
+    "id": "POK-006",
+    "title": "lea/mov",
+    "description": "",
+    "image": "images/POK-006.jpg",
+    "thumbnail": "thumbs/POK-006.jpg"
+  },
+  {
+    "id": "POK-007",
+    "title": "Ляльковий театр „Віртуальна машина“",
+    "description": "",
+    "image": "images/POK-007.jpg",
+    "thumbnail": "thumbs/POK-007.jpg"
+  },
+  {
+    "id": "POK-008",
+    "title": "Еволюція студентських страждань",
+    "description": "",
+    "image": "images/POK-008.jpg",
+    "thumbnail": "thumbs/POK-008.jpg"
+  },
+  {
+    "id": "POK-009",
+    "title": "signed та unsigned числа",
+    "description": "Однакові біти, різне число — все залежить від того, signed це чи unsigned",
+    "image": "images/POK-009.jpg",
+    "thumbnail": "thumbs/POK-009.jpg"
+  },
+  {
+    "id": "POK-010",
+    "title": "Віртуалізація процесора та ізоляція адресних просторів процесів",
+    "description": "Мініатюра, якби сталася помилка і один процес зміг би вирватися до процесора та побачити, що йому брехали і він все ж таки не єдиний (такого не може бути, але просто уявимо)",
+    "image": "images/POK-010.jpg",
+    "thumbnail": "thumbs/POK-010.jpg"
+  },
+  {
+    "id": "POK-011",
+    "title": "Розподіляй і керуй",
+    "description": "",
+    "image": "images/POK-011.jpg",
+    "thumbnail": "thumbs/POK-011.jpg"
+  },
+  {
+    "id": "POK-012",
+    "title": "Пееееетрик (IF = 0)",
+    "description": "Якщо ви не знаєте цього мема, то ось оригінал https://www.instagram.com/reel/Db1hIWuEnST/?utm_source=ig_web_copy_link&dmpr=NTc4MTIwNjQ2YQ==",
+    "image": "images/POK-012.jpg",
+    "thumbnail": "thumbs/POK-012.jpg"
+  },
+  {
+    "id": "POK-013",
+    "title": "Rest in Peace.....",
+    "description": "Гра слів",
+    "image": "images/POK-013.jpg",
+    "thumbnail": "thumbs/POK-013.jpg"
+  },
+  {
+    "id": "POK-014",
+    "title": "базис",
+    "description": "",
+    "image": "images/POK-014.jpg",
+    "thumbnail": "thumbs/POK-014.jpg"
+  },
+  {
+    "id": "POK-015",
+    "title": "Копив до нуля",
+    "description": "Переповнення 8-бітного беззнакового цілого числа",
+    "image": "images/POK-015.jpg",
+    "thumbnail": "thumbs/POK-015.jpg"
+  },
+  {
+    "id": "POK-016",
+    "title": "Робота стеку, нанизування тарілок",
+    "description": "Тарілки стоять \"зверху вниз\", бо стек росте вниз. Підписи rsp-8 і rsp+8 підписано для зрозумілості",
+    "image": "images/POK-016.jpg",
+    "thumbnail": "thumbs/POK-016.jpg"
+  },
+  {
+    "id": "POK-017",
+    "title": "багатозадачності",
+    "description": "",
+    "image": "images/POK-017.jpg",
+    "thumbnail": "thumbs/POK-017.jpg"
+  },
+  {
+    "id": "POK-018",
+    "title": "IRQ and CPU",
+    "description": "",
+    "image": "images/POK-018.jpg",
+    "thumbnail": "thumbs/POK-018.jpg"
+  },
+  {
+    "id": "POK-019",
+    "title": "Зміїна інтерпретація коду (навіщо оптимізовувати, якщо раб всеодно опрацює)",
+    "description": "",
+    "image": "images/POK-019.jpg",
+    "thumbnail": "thumbs/POK-019.jpg"
+  },
+  {
+    "id": "POK-020",
+    "title": "Скінченний автомат багатозадачності",
+    "description": "",
+    "image": "images/POK-020.jpg",
+    "thumbnail": "thumbs/POK-020.jpg"
+  },
+  {
+    "id": "POK-021",
+    "title": "Спорт у нас - надбання мас.",
+    "description": "",
+    "image": "images/POK-021.png",
+    "thumbnail": "thumbs/POK-021.jpg"
+  },
+  {
+    "id": "POK-022",
+    "title": "Stack💘Heap=Stackoverflow✨",
+    "description": "Оригінал https://www.facebook.com/Itsmeshitpostingagain/posts/pov-you-accidentally-entered-the-wrong-classroom/1352047879615680/",
+    "image": "images/POK-022.jpg",
+    "thumbnail": "thumbs/POK-022.jpg"
+  },
+  {
+    "id": "POK-023",
+    "title": "Скінченний автомат багатозадачності та перемикання за таймером",
+    "description": "Мініатюра, якби процес усвідомлював відлік свого часу і панікував, що не встигає. У трьох кадрах показано цикл скінченного автомата в ОС: коли спливає час, переривання IRQ переводить поточний процес зі стану виконання у коробку 'На паузу' (зі збереженням контексту) та передає керування наступному процесу, який ще не здогадується, який насправді IRQ злий :)",
+    "image": "images/POK-023.jpg",
+    "thumbnail": "thumbs/POK-023.jpg"
+  },
+  {
+    "id": "POK-024",
+    "title": "Memory Leak",
+    "description": "Буквальний витік пам'яті з ноутбука у вигляді одиниць та нулів, коли програма не звільняє виділені ресурси, та 'витік пам'яті' студента за день до екзамену, коли вчити треба надто багато, а free memory 0%.",
+    "image": "images/POK-024.jpg",
+    "thumbnail": "thumbs/POK-024.jpg"
+  },
+  {
+    "id": "POK-025",
+    "title": "50 years of engineering for this",
+    "description": "",
+    "image": "images/POK-025.jpg",
+    "thumbnail": "thumbs/POK-025.jpg"
+  },
+  {
+    "id": "POK-026",
+    "title": "Віртуалізація пам'яті",
+    "description": "Однакова віртуальна адреса — різні фізичні будинки: кожен процес \"думає\", що адреса його, хоча насправді вони в різних місцях",
+    "image": "images/POK-026.jpg",
+    "thumbnail": "thumbs/POK-026.jpg"
+  },
+  {
+    "id": "POK-027",
+    "title": "Три шини: адреса, дані, керування",
+    "description": "Три шини одночасно: навігатор каже куди, вантажник — що, диспетчер — що робити. Кур'єр (процесор) отримує всі три сигнали паралельно й виконує доставку або ж може забрати посилку з вказаної адреси(операцію обміну даними).",
+    "image": "images/POK-027.jpg",
+    "thumbnail": "thumbs/POK-027.jpg"
+  },
+  {
+    "id": "POK-028",
+    "title": "Універсальне рішення",
+    "description": "",
+    "image": "images/POK-028.jpg",
+    "thumbnail": "thumbs/POK-028.jpg"
+  },
+  {
+    "id": "POK-029",
+    "title": "різні погляди",
+    "description": "",
+    "image": "images/POK-029.jpg",
+    "thumbnail": "thumbs/POK-029.jpg"
+  },
+  {
+    "id": "POK-030",
+    "title": "Kernel Club",
+    "description": "Відсилання до фільму «Бійцівський клуб» та переходу з User Mode у Kernel Mode за допомогою syscall",
+    "image": "images/POK-030.jpg",
+    "thumbnail": "thumbs/POK-030.jpg"
+  },
+  {
+    "id": "POK-031",
+    "title": "undefined behavior",
+    "description": "",
+    "image": "images/POK-031.jpg",
+    "thumbnail": "thumbs/POK-031.jpg"
+  },
+  {
+    "id": "POK-032",
+    "title": "RAM і Dispatcher",
+    "description": "RAM спокійний, поки Dispatcher працює і все переключає і зберігає",
+    "image": "images/POK-032.jpg",
+    "thumbnail": "thumbs/POK-032.jpg"
+  },
+  {
+    "id": "POK-033",
+    "title": "HDD тут би вже вмер",
+    "description": "",
+    "image": "images/POK-033.jpg",
+    "thumbnail": "thumbs/POK-033.jpg"
+  },
+  {
+    "id": "POK-034",
+    "title": "RAM і ROM на іспиті (з ПОКу)",
+    "description": "Енергозалежність RAM та енергонезалежність ROM",
+    "image": "images/POK-034.jpg",
+    "thumbnail": "thumbs/POK-034.jpg"
+  },
+  {
+    "id": "POK-035",
+    "title": "Куди подівся тригер?",
+    "description": "",
+    "image": "images/POK-035.png",
+    "thumbnail": "thumbs/POK-035.jpg"
+  },
+  {
+    "id": "POK-036",
+    "title": "різниця mov/lea",
+    "description": "lea - лише адресу обчислює(вказує на шафу), а mov - значення за адресою(посилка)",
+    "image": "images/POK-036.jpg",
+    "thumbnail": "thumbs/POK-036.jpg"
+  },
+  {
+    "id": "POK-037",
+    "title": "JMP B",
+    "description": "Буквальний контекст асемблерної команди jmp b - стрибок jump на мітку b, тобто на іншу гілку виконання branch. У прямому сенсі процес перестрибує з однієї гілки на іншу.",
+    "image": "images/POK-037.jpg",
+    "thumbnail": "thumbs/POK-037.jpg"
+  },
+  {
+    "id": "POK-038",
+    "title": "Спроба виконати CLI з User Mode",
+    "description": "Мініатюра, якби це могло виглядати, коли процес хоче прикинутися привілейованим і пройти повз охоронця. Користувацький процес із User Mode (типу як м'який прямокутник у сріблястому скотчі, щоб виглядати як привілейований) намагається пронести привілейовану команду CLI, та охоронець миттєво викриває підробку і натискає FAIL, тоді як усередині Kernel Mode справжні процеси ядра мають на цю інструкцію повне право",
+    "image": "images/POK-038.jpg",
+    "thumbnail": "thumbs/POK-038.jpg"
+  },
+  {
+    "id": "POK-039",
+    "title": "Апорт за адресою 0x0",
+    "description": "",
+    "image": "images/POK-039.jpg",
+    "thumbnail": "thumbs/POK-039.jpg"
+  },
+  {
+    "id": "POK-040",
+    "title": "PF",
+    "description": "",
+    "image": "images/POK-040.jpg",
+    "thumbnail": "thumbs/POK-040.jpg"
+  },
+  {
+    "id": "POK-041",
+    "title": "Солодких снів…........",
+    "description": "Різниця між інструкціями LEA та MOV",
+    "image": "images/POK-041.jpg",
+    "thumbnail": "thumbs/POK-041.jpg"
+  },
+  {
+    "id": "POK-042",
+    "title": "конвеєр виклику",
+    "description": "",
+    "image": "images/POK-042.jpg",
+    "thumbnail": "thumbs/POK-042.jpg"
+  },
+  {
+    "id": "POK-043",
+    "title": "IRQ",
+    "description": "",
+    "image": "images/POK-043.jpg",
+    "thumbnail": "thumbs/POK-043.jpg"
+  },
+  {
+    "id": "POK-044",
+    "title": "volatile",
+    "description": "Без volatile компілятор сам вирішує, що \"зайве\", і викидає це з коду — volatile забороняє йому так робити",
+    "image": "images/POK-044.jpg",
+    "thumbnail": "thumbs/POK-044.jpg"
+  },
+  {
+    "id": "POK-045",
+    "title": "Emotional damage within ПОК",
+    "description": "",
+    "image": "images/POK-045.jpg",
+    "thumbnail": "thumbs/POK-045.jpg"
+  },
+  {
+    "id": "POK-046",
+    "title": "Повернімося до витоків...",
+    "description": "",
+    "image": "images/POK-046.png",
+    "thumbnail": "thumbs/POK-046.jpg"
+  },
+  {
+    "id": "POK-047",
+    "title": "Компілятор, інтерпретатор, JIT",
+    "description": "",
+    "image": "images/POK-047.jpg",
+    "thumbnail": "thumbs/POK-047.jpg"
+  },
+  {
+    "id": "POK-048",
+    "title": "Не дзвони, сам передзвоню",
+    "description": "",
+    "image": "images/POK-048.jpg",
+    "thumbnail": "thumbs/POK-048.jpg"
+  }
+]
